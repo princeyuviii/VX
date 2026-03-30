@@ -42,7 +42,6 @@ export async function POST(request: NextRequest) {
   } catch (error) {
     console.error("API: Fashion analysis error:", error)
 
-    // Return detailed error information
     return NextResponse.json(
       {
         success: false,

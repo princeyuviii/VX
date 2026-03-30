@@ -1,12 +1,5 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
 /node_modules
-/.pnp
-.pnp.js
-
-# testing
-/coverage
 
 # next.js
 /.next/
@@ -15,17 +8,18 @@
 # production
 /build
 
-# misc
-.DS_Store
-*.pem
-
-# debug
+# logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# local env files
+# misc
+.DS_Store
+*.pem
+
+# env files
 .env
+.env.*
 .env*.local
 
 # vercel
@@ -35,13 +29,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Python virtual environments
-/tfenv/
-/tfenv/
-/tfenv/
-/.tfenv/
-
-/__pycache__/
-/*.py[cod]
-
-backend/
+# python
+__pycache__/
+*.py[cod]
